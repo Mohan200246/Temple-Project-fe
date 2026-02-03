@@ -1,0 +1,108 @@
+/* ================================
+   GLOBAL RESET
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  background-color: #f3f4f6;
+  color: #111827;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* ================================
+   HEADER (Fixed at top)
+================================ */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 60px;
+  width: 100%;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Brand Left, Logo Right */
+  padding: 0 24px;
+  z-index: 1000;
+  border-radius: 10px;
+}
+
+.brand {
+  font-size: 20px;
+  font-weight: 700;
+  color: #111827;
+}
+
+/* Logo container to ensure vertical centering */
+.logo-container {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.header-logo {
+  height: 60px; /* Increased height slightly for better visibility */
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* ================================
+   LAYOUT WRAPPER
+================================ */
+.app-container {
+  display: flex;
+  padding-top: 60px; /* Space for fixed header */
+  min-height: 100vh;
+}
+
+/* ================================
+   SIDEBAR (Fixed width)
+================================ */
+.sidebar {
+  width: 240px;
+  background-color: #ffffff;
+  border-right: 1px solid #e5e7eb;
+  padding: 24px 16px;
+  position: fixed; /* Keeps sidebar in place */
+  height: calc(100vh - 60px);
+  border-radius: 10px;
+}
+
+.nav-link {
+  display: block;
+  padding: 12px 16px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  color: #4b5563;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.nav-link:hover {
+  background-color: #f3f4f6;
+  color: #1a73e8;
+}
+
+/* ================================
+   MAIN CONTENT
+================================ */
+.content {
+  margin-left: 240px; /* Offset for the sidebar width */
+  flex: 1;
+  padding: 32px;
+}
+
+.card {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
