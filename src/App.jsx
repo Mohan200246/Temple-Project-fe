@@ -2,7 +2,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Layout from './components/Layout';
 import Dashboard from './pages/Dashboard';
 import Barcode from './pages/Barcode';
-import './App.css';
+import './index.css';
 
 export default function App() {
   return (
